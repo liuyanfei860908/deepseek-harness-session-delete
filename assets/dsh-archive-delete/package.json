@@ -1,0 +1,15 @@
+{
+  "name": "dsh-archive-delete",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "main": "./host.js",
+  "exports": { ".": "./host.js", "./client": "./client.js", "./package.json": "./package.json" },
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "inject": ["@deepseek-ai/dsh-client-ui-workspace", "@deepseek-ai/dsh-client-ui-context-menu"]
+    }
+  }
+}
